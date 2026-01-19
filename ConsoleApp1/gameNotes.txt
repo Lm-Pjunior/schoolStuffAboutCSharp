@@ -1,0 +1,217 @@
+﻿Facility Cs_z also dupped Black Mesa (continue writting lore here)
+
+The life crystal: Able to extract energy out of biomasses aswell as other sources to strenghten itself.
+living organisms seems to be more effective... 
+Further studies showed it being capable of absorbing and releasing surrounding energy.
+...requires further studies.
+
+The AA-serum (All Adapting serum):
+It's main ingredient is the life crystal and for the fusing effect the blood of testsubject Or-0 was used
+aswell as triggering the survival instincts of the organism with a few other chemicals for evoltion.
+
+The origin:
+The true origin remains unknown of these alien 'things'
+but our facility was entrusted a supply of life crystals and a
+test subject... a lot remains unknown but one thing that is for sure...
+the crystals and Or-0 share the same origin.
+
+Mechanical creations:
+
+maxima creationis:
+A biomechanical arm made out of remaining skin tissue of subject Or-0
+that were harvested during some experiments.
+It can be attached to ones stumps as a prosthesis and be used just like a normal arm... and more.
+It allowes one to partialy harness the abilety of the life crystal and Or-0.
+The prosthesis can strengthen and heal itself aswell
+as grant the user enhanced strength aswell as manipulate objects.
+Feed the prosthesis enough and you might gain something... 
+Minor personality chance due to the psychic capabilities of Or-0.
+
+DevNote it becomes an exskeleton but not full armore just the arms and a bit of the back!
+
+
+Visitatio Omniscia:
+A pair of goggles that are capable of looking into another's 
+mind seeing parts of their life, their toughts, will and emotions.
+This device is dangerous to the wearer's mind since it might alter your sense of selve with those you look
+into. Chances might be that you'll die of a seizure if your mind isn't strong enough...
+DevNote: you cannot destroy what isn't there with the labotomy route you can use this JUST FINEEE!!!
+
+DevNote: usefull for finding the  mastermind ONLY with the labotomy route :D but you cannot act for you're
+waaay to dumb... so sadly you'll have to see them die without doing anything cuz your schtuppid!
+You did charge him and got rather angry but you go subdued and you couldn't do anything about it... you
+die with this route... killed by those you tried to protect.
+
+
+
+The experiments:
+
+Generation 0: 
+
+
+
+Generation 16:
+The creatures injected with the AA-serum that is made with experience exrusiating pain as
+the cells in the body fuses with the life crystals,
+if the dosage is off the organism injected with the AA-serum will die due to their cells rapidly bursting
+reducing a once beautiful and alive creature to a pile of waste within minutes
+but if you give the correct dosage it would result in the cells rapidly reconstructing
+and multiplying wich causes the body to rapidly develop.
+The creatures are unstable and seek out energy sources and living beings in order to replenish energy.
+
+Generation 17:
+due to a scientific breakthrough by doctor Elizabeth Blackwell
+we were able to make a new serum that would enhance the 
+adaptebility of creatures which includes intelligence and the ability
+to grow organs depending on the situation.
+The development of greater intelligence than infant chimpanzees is yet to be seen...
+
+Generation 18:
+
+Generation 19:
+
+Generation 20... :
+W-What have... we done? WE CREATED SOMETHING THAT SHOULDN'T EXCIST W-WE'RE DOOMED...
+doomed.... a-am I really going to die in this god forsaken place?
+A place so far removed from society... from my family? This... wasn't what I wanted
+to do...
+
+Goal of the biological field:
+to make a serum capable of enhancing humanities biological adaptablity whilst retaining human form.
+
+The facility sectors:
+
+Sector A:
+Most weapons will be tested here and this is also the training facility for the guards and cadets
+
+Sector B:
+Responsible for the biological experiments and production of diffrent types of serums.
+
+Sector C:
+The mechinical department, responsible for almost all the technology within the facility.
+
+Sector D:
+The sector holding and studying Or-0.
+
+Sector E:
+This is the sector holding most of the experimental subjects.
+Add more later...
+
+Characters:
+
+Idea to add(?): make 'failed applicants' get saved in another data type and you'll see them die
+in horrific ways later on
+depending on the route chosen USE AN ARRAY LIST for this.
+  
+Doc.Johnson: The scientific mind behind most of the technology made in this facility, sadly years of
+research in this place have taken a toll on his mind.
+He's a friendly old man that suffers from schitzophrenia...
+The oldest researcher around the facility...
+
+Dev note: Doc.Johnson isn't actually schitzophrenic but sees and hears things that others 
+cannot due to his long exposure to subject Or-0. He sees diffrent bits of the routes... he is a kind of 
+prophet that tells you what will happen indirectly even after his untimely demise.
+
+Doctor Elizabeth Blackwell: Our lead biological
+scientist and a textbook workaholic, she is our hardest worker.
+Sadly she hasn't been the same after that accident...
+Her work consists of the biological advancement of human adaptabilty
+makking humans adapt to any enviromment.
+A workaholic obsessed with her work.
+
+Doc.Robert: An expert in psychology and neurology that prioritized results above anything
+and tends to be busy with research of diffrent fields he would be a better worker if he wasn't so
+busy inquiring about the origin of the life crystals, not much of a people person.
+
+Dev note: Robert seems like the enemy because
+of the tech used to guide the creatures in the security breach.
+
+Jack: A friendly man that likes to talk with other researchers and the guards.
+He used to work in the D sector.
+
+Dev note: Jack is the mastermind behind it all... 
+he wants to sell the serum. And he was the one to cause the accident
+
+Fin: He died during the accident... together with most scientists in the E sector.
+Doc. Elizabeth's brother, he was assigned to the experiments within sector E.
+
+Testsubject Or-0: A being of unknown origin currently held in the C sector
+and used for many experiments... 
+It's intelligence is notably high and is capable of learning and reconising faces.
+Or-0 was a docile creature when it first woke up but after several tests it has started to 
+lash out more frequently sometimes even escaping or hurting the scientists on site.
+It still retains some kindness within it to other test subjects or other humans
+but it hates those whom wear a coat.
+It has also developed a fear for them and will try to hide ESPECIALY when they have needles 
+with them...
+(continue lore)
+
+Patient 221... generation 20 is basicly a grotesque being made by those blinded with greed, a being with 
+4 disproportionally large arms a hollowed out face and 2 legs...
+it lost the ability to mutate but it cannot truly die
+it's intelligence is higher than most humans and it only feels one thing, pity, for
+these beings are beneeth him
+so weak and fragile... merely a gaze of his can bring them to hallucinate and eventualy kill themselves. 
+write more later...
+
+(continue lore)
+
+
+Game narrative (how the game will go):
+
+Game phase: Tests:
+The applicant enters his name and age.
+
+After the player does this his shooting accuracy will be tested, sadly you kinda suck at this
+but this will buy you time since 
+they think less of you. 
+
+Since you failed this they'll look into what you CAN do for them in the security department... 
+so thus comes the physical exercise, this was something you could actually
+manage so they accept you as a LOW RANKING security guard
+so yea... congrats, you obtained the security baton!
+Jokes aside this thing can easily handle humans under normal circumstances
+due to it being electrically charged but it won't beat a gun anytime soon.
+
+
+The player will than have his blood taken (important later on since it will
+be used to hunt the player down)
+
+After the applicant is accepted the others that failed will be taken to the shelter 
+(remember to add a for loop to go through the array list of the names besides the player character)
+
+After following and completing all the tests you will become a cadet. 
+(possible to give a key and or a weapon that will alowe
+the player to fight back a bit against the upcomming enemies).
+
+Game phase: Onwards we go!
+
+First choise: Rooms 
+A: Go to your allocated room? ( you obtained: Fwiend!!! :D )
+B: Go to the cafeteria ( obtainable item: sausage )
+C: Go to the shooting range ( you... managed to hit the target? you were hidding something before... )
+D: You stare the person in the eyes... what's wrong with you?
+E: Run...?
+F: Punch her! ( you die )
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GameDev notities:
+for Unity i'll have to make the joints parents and the limb bit(?)
+will have to be the child than I code that to move propperly
+
+
+
+

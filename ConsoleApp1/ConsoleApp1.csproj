@@ -43,11 +43,24 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ApplicantList.cs" />
+    <Compile Include="ConstructorPractice.cs" />
+    <Compile Include="ConstructorPractice2.cs" />
+    <Compile Include="MedalionEight.cs" />
+    <Compile Include="MedalionNine.cs" />
+    <Compile Include="MedalionSix.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RoomChoises1.cs" />
+    <Compile Include="SeventhMedalion.cs" />
+    <Compile Include="SpeedrunMedalions.cs" />
+    <Compile Include="TestingStuffAboutCSharp1.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="gameNotes.txt" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
